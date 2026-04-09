@@ -1,0 +1,13 @@
+touch .gitignore
+```
+
+### 1️⃣2️⃣ اكتب فيه:
+```
+node_modules/
+dist/
+.env
+.env.local
+.DS_Store
+*.log
+coverage/
+.vscode/
