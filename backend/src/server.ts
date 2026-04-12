@@ -68,6 +68,10 @@ app.use("/api/competitions", competitionRoutes);
 app.use(notFound);
 app.use(errorHandler);
 // تشغيل السيرفر
-app.listen(PORT, () => {
-  console.log(`\n🚀 Server Connected on: http://localhost:${PORT}\n`);
-});
+if (process.env.NODE_ENV !== 'production') {
+  app.listen(PORT, () => {
+    console.log(`\n🚀 Server Connected on: http://localhost:${PORT}\n`);
+  });
+}
+
+export default app;
